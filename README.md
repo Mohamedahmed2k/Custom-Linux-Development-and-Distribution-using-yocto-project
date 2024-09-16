@@ -13,6 +13,7 @@ This project involves the development and deployment of two customized Linux dis
 - **Audio Support**: For playback and recording.
 - **SQLite**: Lightweight database management.
 - **REST API**: Supports HTTP-based API interactions.
+- **CAN Protocol**: Utilizes `can-utils` for Controller Area Network communication.
 - **Meta-qt5**: For developing graphical applications.
 - **Custom Observability Layer**: For system monitoring.
 
@@ -35,14 +36,16 @@ This project involves the development and deployment of two customized Linux dis
 - **Audio Recipe**: Adds support for audio playback and recording.
 - **SQLite Recipe**: Integrates SQLite for lightweight database management.
 - **REST API Recipe**: Configures REST API support for HTTP-based interactions.
+- **CAN Protocol Recipe**: Utilizes `can-utils` to enable Controller Area Network (CAN) communication, providing essential tools such as `candump`, `canplayer`, and `cangen` for CAN bus management.
 
 ## Custom Layers
 
-- **Observability Layer**: Developed for enhanced system monitoring and performance insights. Contributed to the open-source project on Open-Embedded.
+- **Observability Layer**: Developed for enhanced system monitoring and performance insights. Contributed to an open-source project on Open-Embedded.
 
 ## Testing and Optimization
 
 Created a native C++ application for testing and managed image recipes to ensure efficient deployment. Conducted thorough testing and optimization to maintain robust system performance.
+
 
 ## Getting Started
 
